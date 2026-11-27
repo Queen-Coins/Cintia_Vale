@@ -5,7 +5,7 @@ const FALLBACK_CONFIG = {
         metaDescription: "Tu cajera de confianza | 24 horas",
         name: "Vale",
         subtitle: "Tu cajera de confianza",
-        quote: "¡Nunca dejes de probar suerte! ✨<br>¿Quién te dice que hoy es tu gran día? 🍀🔥<br>Vení con toda la ilusión y disfrutá de la mejor atención de tu cajera Vale 💜💚",
+        quote: "¡Nunca dejes de probar suerte! ✨<br>¿Quién te dice que hoy es tu gran día? 🍀<br>Vení con toda la ilusión y disfrutá de la mejor atención de tu cajera Vale 💜💚",
         availabilityTitle: "En Línea 24hs",
         availabilitySubtitle: "Elegí un WhatsApp para comunicarte:",
         platformTitle: "Plataforma",
@@ -186,7 +186,7 @@ function drawRoulette() {
 
     for (let i = 0; i < numSegments; i++) {
         const angle = currentAngle + i * arcSize;
-        const isPurple = i % 2 === 0;
+        const isEven = i % 2 === 0;
         const img = loadedImages[i];
 
         ctx.save();
@@ -209,11 +209,11 @@ function drawRoulette() {
 
             ctx.restore();
         } else {
-            ctx.fillStyle = isPurple ? '#5a189a' : '#2f8f13';
+            ctx.fillStyle = isEven ? '#5a189a' : '#850854';
             ctx.fill();
         }
 
-        ctx.strokeStyle = isPurple ? '#e0b3ff' : '#7dff4f';
+        ctx.strokeStyle = isEven ? '#e6b8ff' : '#ff77d4';
         ctx.lineWidth = 1.5;
         ctx.stroke();
 

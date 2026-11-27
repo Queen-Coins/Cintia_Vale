@@ -1,36 +1,33 @@
-/* ! <=====( PALETA 60-30-10 NEÓN: 60% MORADO / 30% VERDE / 10% ROSA )=====> */
+/* ! <=====( PALETA NEÓN MORADO + ROSA / MAGENTA )=====> */
 :root {
-    /* ? 60% Dominante: Morado / Violeta claro neón y fondos profundos */
-    --bg-deep: #10071a;
-    --surface-primary: rgba(24, 11, 39, 0.96);
-    --surface-card: rgba(34, 16, 56, 0.92);
-    --purple-soft: #e0b3ff;
-    --purple-neon: #be63ff;
-    --purple-mid: #8b3dff;
-    --purple-deep: #5a189a;
-    --purple-border: rgba(204, 136, 255, 0.62);
+    /* ? Base profunda y superficies moradas */
+    --bg-deep: #11061c;
+    --surface-primary: rgba(25, 9, 43, 0.96);
+    --surface-card: rgba(37, 15, 62, 0.92);
+    --purple-soft: #e6b8ff;
+    --purple-neon: #c45bff;
+    --purple-mid: #8e2de2;
+    --purple-deep: #4b127d;
+    --purple-border: rgba(212, 130, 255, 0.65);
 
-    /* ? 30% Secundario: Verde neón para acentos, flecha, bordes activos y botones */
-    --green-soft: #c9ffad;
-    --green-neon: #7dff4f;
-    --green-mid: #3ec419;
-    --green-border: rgba(125, 255, 79, 0.68);
+    /* ? Rosa / Magenta principal de la referencia */
+    --pink-soft: #ffd1f0;
+    --pink-bright: #ff77d4;
+    --pink-neon: #ff2eb3;
+    --pink-mid: #d9148c;
+    --pink-deep: #850854;
+    --pink-border: rgba(255, 94, 196, 0.78);
 
-    /* ? 10% Acento: Rosa neón para detalles puntuales, títulos de modal y foco */
-    --pink-soft: #ffc2eb;
-    --pink-neon: #ff5ec4;
-    --pink-border: rgba(255, 94, 196, 0.72);
-
-    /* * Degradado de verdes en botones */
+    /* * Degradado de rosas/magentas neón en botones */
     --btn-gradient: linear-gradient(
         90deg,
-        #b6f5b0 0%,
-        #56d961 48%,
-        #6cb851 100%
+        #ff69cc 0%,
+        #ff26a8 52%,
+        #e01494 100%
     );
 
     --btn-text-color: #ffffff;
-    --text-muted: #d5c4e6;
+    --text-muted: #dfb8eb;
 }
 
 /* ! <=====( RESET Y ESTILOS BASE )=====> */
@@ -62,14 +59,14 @@ body::after {
     position: fixed;
     inset: 0;
     background:
-        radial-gradient(circle at 50% 18%, rgba(157, 78, 221, 0.34) 0%, rgba(16, 7, 26, 0.96) 62%),
-        radial-gradient(circle at 85% 78%, rgba(125, 255, 79, 0.08) 0%, transparent 45%),
-        radial-gradient(circle at 15% 82%, rgba(255, 94, 196, 0.08) 0%, transparent 40%);
+        radial-gradient(circle at 50% 16%, rgba(255, 46, 179, 0.22) 0%, rgba(17, 6, 28, 0.96) 62%),
+        radial-gradient(circle at 82% 76%, rgba(196, 91, 255, 0.16) 0%, transparent 45%),
+        radial-gradient(circle at 18% 82%, rgba(255, 119, 212, 0.12) 0%, transparent 40%);
     pointer-events: none;
     z-index: 0;
 }
 
-/* ! <=====( CONTENEDOR PRINCIPAL - 60% MORADO )=====> */
+/* ! <=====( CONTENEDOR PRINCIPAL )=====> */
 .container {
     position: relative;
     z-index: 1;
@@ -80,8 +77,9 @@ body::after {
     border-radius: 20px;
     padding: 20px 14px;
     box-shadow:
-        0 12px 28px rgba(0, 0, 0, 0.85),
-        0 0 18px rgba(190, 99, 255, 0.28);
+        0 12px 28px rgba(0, 0, 0, 0.88),
+        0 0 20px rgba(196, 91, 255, 0.34),
+        inset 0 0 12px rgba(255, 46, 179, 0.14);
     text-align: center;
     color: var(--btn-text-color);
     display: flex;
@@ -110,13 +108,13 @@ body::after {
     line-height: 1.08;
     letter-spacing: 1px;
     padding: 0 12px;
-    color: #f9dcff;
+    color: #fff2fb;
     text-shadow:
         0 0 4px #ffffff,
-        0 0 10px #ebb3ff,
-        0 0 20px #c44dff,
-        0 0 34px #9d24ff,
-        0 0 48px rgba(177, 56, 255, 0.72);
+        0 0 10px #ffb8eb,
+        0 0 20px #ff47be,
+        0 0 34px #d9148c,
+        0 0 48px rgba(255, 46, 179, 0.78);
 }
 
 .subtitle {
@@ -126,8 +124,8 @@ body::after {
     font-size: 1.48rem;
     line-height: 1.2;
     letter-spacing: 0.4px;
-    color: var(--green-soft);
-    text-shadow: 0 0 10px rgba(125, 255, 79, 0.35);
+    color: var(--pink-soft);
+    text-shadow: 0 0 10px rgba(255, 119, 212, 0.42);
 }
 
 /* ! <=====( TARJETAS DE SECCIÓN )=====> */
@@ -142,8 +140,10 @@ body::after {
 .section-title {
     font-family: 'Anta', sans-serif;
     font-size: 1.55rem;
-    color: var(--purple-soft);
-    text-shadow: 0 0 10px rgba(190, 99, 255, 0.4);
+    color: var(--pink-soft);
+    text-shadow:
+        0 0 8px rgba(255, 119, 212, 0.55),
+        0 0 16px rgba(196, 91, 255, 0.35);
     margin-bottom: 6px;
     display: flex;
     align-items: center;
@@ -152,8 +152,8 @@ body::after {
 }
 
 .section-title i {
-    color: var(--green-neon);
-    text-shadow: 0 0 8px rgba(125, 255, 79, 0.55);
+    color: var(--pink-bright);
+    text-shadow: 0 0 10px rgba(255, 46, 179, 0.7);
 }
 
 .card-subtitle {
@@ -165,15 +165,15 @@ body::after {
 }
 
 /* ! <=====( BARRA MOTIVADORA ESTILO NEÓN )=====> */
-/* /* ------ SIN BORDE IZQUIERDO VERDE, CON TUBO NEÓN SIMÉTRICO ------ */
+/* /* ------ TUBO NEÓN MORADO Y ROSA ------ */
 .quote-card {
-    background: linear-gradient(180deg, rgba(139, 61, 255, 0.16) 0%, rgba(34, 16, 56, 0.92) 100%);
+    background: linear-gradient(180deg, rgba(255, 46, 179, 0.14) 0%, rgba(37, 15, 62, 0.94) 100%);
     border: 1.5px solid var(--purple-neon);
     border-radius: 14px;
     padding: 14px 14px;
     box-shadow:
-        0 0 14px rgba(190, 99, 255, 0.28),
-        inset 0 0 12px rgba(190, 99, 255, 0.16);
+        0 0 15px rgba(196, 91, 255, 0.3),
+        inset 0 0 12px rgba(255, 46, 179, 0.16);
 }
 
 .quote-text {
@@ -182,13 +182,13 @@ body::after {
     font-size: 1.02rem;
     line-height: 1.55;
     letter-spacing: 0.3px;
-    color: #f6e7ff;
+    color: #fff3fc;
     text-shadow:
-        0 0 6px rgba(224, 179, 255, 0.65),
-        0 0 14px rgba(190, 99, 255, 0.45);
+        0 0 6px rgba(255, 209, 240, 0.55),
+        0 0 14px rgba(196, 91, 255, 0.45);
 }
 
-/* ! <=====( COMPONENTE RULETA - 30% VERDE ACTIVO )=====> */
+/* ! <=====( COMPONENTE RULETA )=====> */
 .roulette-section {
     display: flex;
     flex-direction: column;
@@ -201,13 +201,13 @@ body::after {
     height: 250px;
     margin: 12px 0 16px;
     border-radius: 50%;
-    border: 2px solid var(--green-neon);
+    border: 2px solid var(--pink-neon);
     box-shadow:
-        0 0 16px rgba(125, 255, 79, 0.35),
-        0 0 22px rgba(190, 99, 255, 0.25);
+        0 0 16px rgba(255, 46, 179, 0.42),
+        0 0 22px rgba(196, 91, 255, 0.28);
 }
 
-/* * Flecha indicadora en verde neón */
+/* * Flecha indicadora en rosa neón */
 .pointer {
     position: absolute;
     top: -12px;
@@ -217,9 +217,9 @@ body::after {
     height: 0;
     border-left: 12px solid transparent;
     border-right: 12px solid transparent;
-    border-top: 22px solid var(--green-neon);
+    border-top: 22px solid var(--pink-bright);
     z-index: 10;
-    filter: drop-shadow(0 0 8px rgba(125, 255, 79, 0.75));
+    filter: drop-shadow(0 0 8px rgba(255, 46, 179, 0.85));
 }
 
 .roulette-wheel-wrapper {
@@ -245,7 +245,7 @@ body::after {
     border-radius: 50%;
 }
 
-/* ! <=====( DIVISOR CON ACENTO ROSA 10% )=====> */
+/* ! <=====( DIVISOR )=====> */
 .section-divider {
     display: flex;
     align-items: center;
@@ -263,13 +263,13 @@ body::after {
 
 .section-divider span {
     padding: 0 10px;
-    color: var(--pink-neon);
+    color: var(--pink-bright);
     font-size: 0.92rem;
-    text-shadow: 0 0 8px rgba(255, 94, 196, 0.65);
+    text-shadow: 0 0 10px rgba(255, 46, 179, 0.8);
 }
 
-/* ! <=====( BOTONES UNIFICADOS - DEGRADADO DE VERDES )=====> */
-/* /* ------ ESTILO CONSTANTE DE TEXTO Y DEGRADADO VERDE ------ */
+/* ! <=====( BOTONES UNIFICADOS - DEGRADADO DE ROSAS )=====> */
+/* /* ------ ESTILO CONSTANTE DE TEXTO Y DEGRADADO ROSA NEÓN ------ */
 .btn {
     font-family: 'Chakra Petch', sans-serif;
     display: flex;
@@ -284,11 +284,11 @@ body::after {
     letter-spacing: 0.4px;
     color: var(--btn-text-color);
     background: var(--btn-gradient);
-    border: 1px solid var(--green-soft);
-    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.75);
+    border: 1px solid var(--pink-soft);
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.72);
     box-shadow:
-        0 4px 12px rgba(0, 0, 0, 0.55),
-        0 0 14px rgba(125, 255, 79, 0.25);
+        0 4px 12px rgba(0, 0, 0, 0.6),
+        0 0 16px rgba(255, 46, 179, 0.36);
     transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
     cursor: pointer;
     width: 100%;
@@ -296,15 +296,15 @@ body::after {
 
 .btn i {
     color: var(--btn-text-color);
-    filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.7));
+    filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.65));
 }
 
 .btn:hover {
     transform: translateY(-1px);
-    border-color: var(--green-neon);
+    border-color: #ffffff;
     box-shadow:
-        0 6px 14px rgba(0, 0, 0, 0.6),
-        0 0 16px rgba(125, 255, 79, 0.35);
+        0 6px 14px rgba(0, 0, 0, 0.65),
+        0 0 18px rgba(255, 46, 179, 0.48);
 }
 
 .btn:active {
@@ -327,7 +327,7 @@ body::after {
 .modal-overlay {
     position: fixed;
     inset: 0;
-    background: rgba(8, 3, 15, 0.88);
+    background: rgba(10, 3, 18, 0.88);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -344,7 +344,7 @@ body::after {
 }
 
 .modal-content {
-    background: #1b0c2e;
+    background: #1d0a33;
     color: var(--btn-text-color);
     padding: 22px 18px;
     border-radius: 16px;
@@ -354,7 +354,7 @@ body::after {
     border: 2px solid var(--pink-neon);
     box-shadow:
         0 10px 24px rgba(0, 0, 0, 0.85),
-        0 0 18px rgba(255, 94, 196, 0.28);
+        0 0 20px rgba(255, 46, 179, 0.35);
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -367,8 +367,8 @@ body::after {
     margin-bottom: 12px;
     font-size: 1.15rem;
     text-shadow:
-        0 0 8px rgba(255, 94, 196, 0.55),
-        0 0 16px rgba(255, 94, 196, 0.3);
+        0 0 8px rgba(255, 119, 212, 0.6),
+        0 0 16px rgba(255, 46, 179, 0.35);
 }
 
 .modal-game-img {
@@ -376,7 +376,7 @@ body::after {
     height: 100px;
     object-fit: cover;
     border-radius: 12px;
-    border: 2px solid var(--purple-soft);
+    border: 2px solid var(--pink-bright);
     margin-bottom: 10px;
 }
 

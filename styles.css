@@ -10,7 +10,7 @@
     --purple-deep: #5a189a;
     --purple-border: rgba(204, 136, 255, 0.62);
 
-    /* ? 30% Secundario: Verde neón para acentos, flecha, bordes activos y detalles */
+    /* ? 30% Secundario: Verde neón para acentos, flecha, bordes activos y botones */
     --green-soft: #c9ffad;
     --green-neon: #7dff4f;
     --green-mid: #3ec419;
@@ -21,13 +21,12 @@
     --pink-neon: #ff5ec4;
     --pink-border: rgba(255, 94, 196, 0.72);
 
-    /* * Gradiente principal de botones (60% morado + 30% verde + toque 10% rosa) */
+    /* * Degradado de verdes en botones */
     --btn-gradient: linear-gradient(
-        135deg,
-        #6d28d9 0%,
-        #9d4edd 52%,
-        #39b518 88%,
-        #ff5ec4 135%
+        90deg,
+        #b6f5b0 0%,
+        #56d961 48%,
+        #6cb851 100%
     );
 
     --btn-text-color: #ffffff;
@@ -91,9 +90,9 @@ body::after {
 }
 
 /* ! <=====( ENCABEZADO SIN FOTO )=====> */
-/* /* ------ TÍTULO NEÓN Y SUBTÍTULO CURSIVO ------ */
+/* /* ------ TÍTULO NEÓN OLEO SCRIPT SWASH CAPS ------ */
 .profile-header {
-    padding: 4px 0 2px;
+    padding: 6px 0 2px;
 }
 
 .title-text-group {
@@ -101,20 +100,23 @@ body::after {
     flex-direction: column;
     align-items: center;
     text-align: center;
-    gap: 6px;
+    gap: 8px;
 }
 
 .title {
-    font-family: 'Neon Tubes 2', 'Tilt Neon', cursive;
-    font-size: 4.35rem;
-    line-height: 1.05;
-    letter-spacing: 3px;
-    color: #f8e8ff;
+    font-family: "Oleo Script Swash Caps", cursive;
+    font-weight: 400;
+    font-size: 4.5rem;
+    line-height: 1.08;
+    letter-spacing: 1px;
+    padding: 0 12px;
+    color: #f9dcff;
     text-shadow:
-        0 0 6px #ffffff,
-        0 0 14px var(--purple-soft),
-        0 0 26px var(--purple-neon),
-        0 0 38px rgba(255, 94, 196, 0.45);
+        0 0 4px #ffffff,
+        0 0 10px #ebb3ff,
+        0 0 20px #c44dff,
+        0 0 34px #9d24ff,
+        0 0 48px rgba(177, 56, 255, 0.72);
 }
 
 .subtitle {
@@ -177,7 +179,7 @@ body::after {
 .quote-text {
     font-family: 'Tilt Neon', 'Chakra Petch', sans-serif;
     text-align: center;
-    font-size: 1.04rem;
+    font-size: 1.02rem;
     line-height: 1.55;
     letter-spacing: 0.3px;
     color: #f6e7ff;
@@ -266,8 +268,8 @@ body::after {
     text-shadow: 0 0 8px rgba(255, 94, 196, 0.65);
 }
 
-/* ! <=====( BOTONES UNIFICADOS )=====> */
-/* /* ------ ESTILO CONSTANTE DE TEXTO Y BOTONES ------ */
+/* ! <=====( BOTONES UNIFICADOS - DEGRADADO DE VERDES )=====> */
+/* /* ------ ESTILO CONSTANTE DE TEXTO Y DEGRADADO VERDE ------ */
 .btn {
     font-family: 'Chakra Petch', sans-serif;
     display: flex;
@@ -282,10 +284,11 @@ body::after {
     letter-spacing: 0.4px;
     color: var(--btn-text-color);
     background: var(--btn-gradient);
-    border: 1px solid var(--purple-soft);
+    border: 1px solid var(--green-soft);
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.75);
     box-shadow:
         0 4px 12px rgba(0, 0, 0, 0.55),
-        0 0 12px rgba(190, 99, 255, 0.28);
+        0 0 14px rgba(125, 255, 79, 0.25);
     transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
     cursor: pointer;
     width: 100%;
@@ -293,14 +296,15 @@ body::after {
 
 .btn i {
     color: var(--btn-text-color);
+    filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.7));
 }
 
 .btn:hover {
     transform: translateY(-1px);
-    border-color: var(--pink-soft);
+    border-color: var(--green-neon);
     box-shadow:
         0 6px 14px rgba(0, 0, 0, 0.6),
-        0 0 14px rgba(255, 94, 196, 0.35);
+        0 0 16px rgba(125, 255, 79, 0.35);
 }
 
 .btn:active {
@@ -405,8 +409,7 @@ body::after {
     }
 
     .title {
-        font-size: 3.1rem;
-        letter-spacing: 2px;
+        font-size: 3.3rem;
     }
 
     .subtitle {
@@ -414,7 +417,7 @@ body::after {
     }
 
     .quote-text {
-        font-size: 0.96rem;
+        font-size: 0.95rem;
     }
 
     .roulette-container {

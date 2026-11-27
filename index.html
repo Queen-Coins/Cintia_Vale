@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <link rel="icon" href="assets/Icon-Tab.jpg" type="image/jpeg">
+
+    <!-- ! <=====( METADATOS DE PREVISUALIZACIÓN Y SEO )=====> -->
+    <title id="pageTitle">Vale</title>
+    <meta id="metaDescription" name="description" content="Tu cajera de confianza | 24 horas">
+
+    <!-- ? Open Graph / WhatsApp / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://queen-coins.github.io/Vale/">
+    <meta property="og:title" content="Vale">
+    <meta property="og:description" content="Tu cajera de confianza | 24 horas">
+    <meta property="og:image" content="https://queen-coins.github.io/Vale/assets/Icon-Preview.jpg">
+    <meta property="og:image:secure_url" content="https://queen-coins.github.io/Vale/assets/Icon-Preview.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <!-- ? Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Vale">
+    <meta name="twitter:description" content="Tu cajera de confianza | 24 horas">
+    <meta name="twitter:image" content="https://queen-coins.github.io/Vale/assets/Icon-Preview.jpg">
+
+    <!-- ! <=====( TIPOGRAFÍAS DE GOOGLE FONTS )=====> -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anta&family=Chakra+Petch:ital,wght@0,500;0,600;0,700;1,500&family=Cormorant+Garamond:ital,wght@1,600;1,700&family=Neon+Tubes+2&family=Tilt+Neon&display=swap" rel="stylesheet">
+
+    <!-- ! <=====( ESTILOS CSS E ICONOS )=====> -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- ! <=====( CONTENEDOR TARJETA PRINCIPAL )=====> -->
+    <main class="container">
+
+        <!-- /* ------ ENCABEZADO Y MARCA ------ */ -->
+        <header class="profile-header">
+            <div class="title-text-group">
+                <h1 id="brandName" class="title">Vale</h1>
+                <p id="brandSubtitle" class="subtitle">Tu cajera de confianza</p>
+            </div>
+        </header>
+
+        <!-- /* ------ FRASE MOTIVADORA NEÓN ------ */ -->
+        <section class="card-section quote-card">
+            <p id="quoteText" class="quote-text">Las buenas rachas llegan cuando menos lo esperás 🍀✨<br>Cargá, girá y dejá que la suerte haga lo suyo 💜💚<br>Siempre atenta con vos, cajera Vale 🩷</p>
+        </section>
+
+        <!-- /* ------ CANALES DE WHATSAPP ------ */ -->
+        <section class="card-section info-card">
+            <h2 id="availabilityTitle" class="section-title"><i class="fa-solid fa-headset" aria-hidden="true"></i>En Línea 24hs</h2>
+            <p id="availabilitySubtitle" class="card-subtitle">Elegí un WhatsApp para comunicarte:</p>
+
+            <div id="whatsappLinks" class="links-section">
+                <a href="https://wa.link/xlmlp7" target="_blank" rel="noopener noreferrer" class="btn">
+                    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp Principal
+                </a>
+                <a href="https://wa.link/rjdrdn" target="_blank" rel="noopener noreferrer" class="btn">
+                    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp Alternativo
+                </a>
+            </div>
+        </section>
+
+        <!-- /* ------ ACCESO A LA PLATAFORMA ------ */ -->
+        <section class="card-section platform-card">
+            <h2 id="platformTitle" class="section-title"><i class="fa-solid fa-gamepad" aria-hidden="true"></i> Plataforma</h2>
+            <p id="platformSubtitle" class="card-subtitle">Ingresá para jugar directamente:</p>
+
+            <a id="platformLink" href="https://celuapuestas.fans/" target="_blank" rel="noopener noreferrer" class="btn">
+                <i class="fa-solid fa-arrow-right-to-bracket" aria-hidden="true"></i> Entrar a CeluApuestas
+            </a>
+        </section>
+
+        <!-- /* ------ DIVISOR VISUAL ------ */ -->
+        <div class="section-divider">
+            <span><i class="fa-solid fa-clover" aria-hidden="true"></i></span>
+        </div>
+
+        <!-- /* ------ RULETA INTERACTIVA ------ */ -->
+        <section class="card-section roulette-section">
+            <h2 id="rouletteTitle" class="section-title"><i class="fa-solid fa-clover" aria-hidden="true"></i> Probá tu suerte</h2>
+
+            <div class="roulette-container">
+                <div class="pointer" aria-hidden="true"></div>
+                <div class="roulette-wheel-wrapper">
+                    <canvas id="rouletteCanvas" width="300" height="300"></canvas>
+                </div>
+            </div>
+
+            <button id="spinBtn" type="button" class="btn">
+                <i class="fa-solid fa-rotate" aria-hidden="true"></i> ¡GIRAR RULETA!
+            </button>
+        </section>
+
+        <!-- /* ------ JUEGO RESPONSABLE ------ */ -->
+        <section class="card-section disclaimer-section">
+            <p id="disclaimerText" class="disclaimer-text">Jugá con responsabilidad. <br> ¡Mayores de 18 años!</p>
+        </section>
+    </main>
+
+    <!-- ! <=====( MODAL EMERGENTE DE RESULTADOS )=====> -->
+    <div id="resultModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modalGameText">
+        <div class="modal-content">
+            <h3 id="modalTitle" class="modal-title">¡Este es tu próximo destino!</h3>
+            <img id="modalGameImg" src="" alt="Juego seleccionado" class="modal-game-img">
+            <p id="modalGameText" class="modal-game-text">Juego seleccionado</p>
+            <div class="modal-actions">
+                <button id="closeModalBtn" type="button" class="btn">Cerrar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ! <=====( LÓGICA Y SCRIPTS )=====> -->
+    <script src="script.js"></script>
+</body>
+</html>

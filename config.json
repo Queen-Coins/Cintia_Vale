@@ -1,0 +1,54 @@
+{
+  "brand": {
+    "pageTitle": "Vale",
+    "metaDescription": "Tu cajera de confianza | 24 horas",
+    "name": "Vale",
+    "subtitle": "Tu cajera de confianza",
+    "quote": "Las buenas rachas llegan cuando menos lo esperás 🍀✨<br>Cargá, girá y dejá que la suerte haga lo suyo 💜💚<br>Siempre atenta con vos, cajera Vale 🩷",
+    "availabilityTitle": "En Línea 24hs",
+    "availabilitySubtitle": "Elegí un WhatsApp para comunicarte:",
+    "platformTitle": "Plataforma",
+    "platformSubtitle": "Ingresá para jugar directamente:",
+    "platformLabel": "Entrar a CeluApuestas",
+    "platformUrl": "https://celuapuestas.fans/",
+    "rouletteTitle": "Probá tu suerte",
+    "spinLabel": "¡GIRAR RULETA!",
+    "modalTitle": "¡Este es tu próximo destino!",
+    "modalCloseLabel": "Cerrar",
+    "disclaimer": "Jugá con responsabilidad. <br> ¡Mayores de 18 años!"
+  },
+  "contacts": [
+    {
+      "label": "WhatsApp Principal",
+      "url": "https://wa.link/xlmlp7",
+      "icon": "fa-brands fa-whatsapp"
+    },
+    {
+      "label": "WhatsApp Alternativo",
+      "url": "https://wa.link/rjdrdn",
+      "icon": "fa-brands fa-whatsapp"
+    }
+  ],
+  "games": [
+    { "name": "5 Lions Gold", "image": "img/5-Lions-Gold.jpg" },
+    { "name": "Big Bass Bonanza", "image": "img/Big-Bass-Bonanza.jpg" },
+    { "name": "Coin Volcano", "image": "img/Coin-Volcano.jpg" },
+    { "name": "Congo Cash", "image": "img/Congo-Cash.jpg" },
+    { "name": "Diamond Strike", "image": "img/Diamond-Strike.jpg" },
+    { "name": "Egyptian Fortunes", "image": "img/Egyptian-Fortunes.jpg" },
+    { "name": "Fire Portals", "image": "img/Fire-Portals.jpg" },
+    { "name": "Gates Of Olympus", "image": "img/Gates-Of-Olympus.jpg" },
+    { "name": "Gold Party", "image": "img/Gold-Party.jpg" },
+    { "name": "Great Rhino", "image": "img/Great-Rhino.jpg" },
+    { "name": "Joker's Jewels", "image": "img/Joker-Jewels.jpg" },
+    { "name": "Mayan Cache", "image": "img/Mayan-Cache.jpg" },
+    { "name": "Medusas Stones", "image": "img/Medusas-Stones.jpg" },
+    { "name": "Mustang Gold", "image": "img/Mustang-Gold.jpg" },
+    { "name": "Rush Fever 7s", "image": "img/Rush-Fever-7s.jpg" },
+    { "name": "Shake Shake Money Tree", "image": "img/Shake-Shake-Money-Tree.jpg" },
+    { "name": "Sugar Rush", "image": "img/Sugar-Rush.jpg" },
+    { "name": "Sweet Bonanza 1000", "image": "img/Sweet-Bonanza-1000.jpg" },
+    { "name": "Super Hot Chilli", "image": "img/Super-Hot-Chilli.jpg" },
+    { "name": "Tree Of Riches", "image": "img/Tree-Of-Riches.jpg" }
+  ]
+}

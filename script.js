@@ -1,11 +1,11 @@
 // ! <=====( CONFIGURACIÓN DE RESPALDO Y CATÁLOGO )=====>
 const FALLBACK_CONFIG = {
     brand: {
-        pageTitle: "Vale",
-        metaDescription: "Tu cajera de confianza | 24 horas",
-        name: "Vale",
-        subtitle: "Tu cajera de confianza",
-        quote: "¡Nunca dejes de probar suerte! ✨<br>¿Quién te dice que hoy es tu gran día? 🍀<br>Vení con toda la ilusión y disfrutá de la mejor atención de tu cajera Vale 💜💚",
+        pageTitle: "Cintia y Vale",
+        metaDescription: "Tus cajeras de confianza | 24 horas",
+        name: "Cintia y Vale",
+        subtitle: "Tus cajeras de confianza",
+        quote: "¡Nunca dejes de probar suerte! ✨<br>¿Quién te dice que hoy es tu gran día? 🍀<br>Vení con toda la ilusión y disfrutá de la mejor atención de tus cajeras Cintia y Vale 💜♥️",
         availabilityTitle: "En Línea 24hs",
         availabilitySubtitle: "Elegí un WhatsApp para comunicarte:",
         platformTitle: "Plataforma",
@@ -49,7 +49,7 @@ const FALLBACK_CONFIG = {
         { name: "Shake Shake Money Tree", image: "img/Shake-Shake-Money-Tree.jpg" },
         { name: "Sugar Rush", image: "img/Sugar-Rush.jpg" },
         { name: "Sweet Bonanza 1000", image: "img/Sweet-Bonanza-1000.jpg" },
-        { name: "Super Hot Chilli", image: "img/Super-Hot-Chilli.jpg" },
+        { name: "Super Hot Chilli", "image": "img/Super-Hot-Chilli.jpg" },
         { name: "Tree Of Riches", image: "img/Tree-Of-Riches.jpg" }
     ]
 };

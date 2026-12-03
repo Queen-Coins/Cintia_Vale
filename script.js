@@ -5,7 +5,7 @@ const FALLBACK_CONFIG = {
         metaDescription: "Tus cajeras de confianza | 24 horas",
         name: "Cintia y Vale",
         subtitle: "Tus cajeras de confianza",
-        quote: "¡Nunca dejes de probar suerte! ✨<br>¿Quién te dice que hoy es tu gran día? 🍀<br>Vení con toda la ilusión y disfrutá de la mejor atención de tus cajeras Cintia y Vale 💜♥️",
+        quote: "¡Nunca dejes de probar suerte! ✨<br>¿Quién te dice que hoy es tu gran día? 🍀<br>Vení con toda la ilusión y disfrutá de la mejor atención de tus cajeras<br>Cintia y Vale.",
         availabilityTitle: "En Línea 24hs",
         availabilitySubtitle: "Elegí un WhatsApp para comunicarte:",
         platformTitle: "Plataforma",
